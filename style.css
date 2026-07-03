@@ -1755,31 +1755,69 @@ img {
   }
 
 
+  /* FIX TOP BAR MOBILE: text bên trái, icon bên phải */
+@media (max-width: 768px) {
   .top-bar {
     height: auto;
+    padding: 10px 0;
   }
 
   .top-content {
     height: auto;
-    padding: 10px 0;
-    flex-direction: column;
-    gap: 8px;
-    text-align: center;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    text-align: left;
   }
 
   .top-left {
+    flex: 1;
+    min-width: 0;
+    display: flex;
     flex-direction: column;
-    gap: 6px;
+    align-items: flex-start;
+    gap: 7px;
   }
 
   .top-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 6px;
+    color: #ffffff;
     font-size: 10px;
-    justify-content: center;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .top-item svg {
+    width: 11px;
+    height: 11px;
+    min-width: 11px;
   }
 
   .top-right {
-    gap: 16px;
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    padding-top: 2px;
   }
+
+  .top-right a {
+    width: 13px;
+    height: 13px;
+  }
+
+  .top-right a svg {
+    width: 13px;
+    height: 13px;
+  }
+}
 
 
   .header {
