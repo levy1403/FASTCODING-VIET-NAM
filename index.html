@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Reanty - Real Estate Landing Page</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="i-user-money" viewBox="0 0 24 24">
+      <path d="M10 11.5a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" />
+      <path d="M3 21c.6-4.1 3.1-6.4 7-6.4 2 0 3.6.6 4.8 1.7" />
+      <path d="M17.6 20.7c1.8 0 3.2-1.4 3.2-3.2s-1.4-3.2-3.2-3.2-3.2 1.4-3.2 3.2 1.4 3.2 3.2 3.2Z" />
+      <path d="M17.6 15.7v3.6M16.4 16.5h1.8c.5 0 .9.3.9.8s-.4.8-.9.8h-1.2" />
+    </symbol>
+
+    <symbol id="i-home-money" viewBox="0 0 24 24">
+      <path d="M3 11.2 12 4l9 7.2" />
+      <path d="M5.5 10.2V20h8" />
+      <path d="M18 20.7c1.8 0 3.2-1.4 3.2-3.2S19.8 14.3 18 14.3s-3.2 1.4-3.2 3.2 1.4 3.2 3.2 3.2Z" />
+      <path d="M18 15.8v3.4M16.8 16.6h1.8c.5 0 .9.3.9.8s-.4.8-.9.8h-1.2" />
+    </symbol>
+
+    <symbol id="i-home-line" viewBox="0 0 24 24">
+      <path d="M3 11.4 12 4l9 7.4" />
+      <path d="M5.5 10.2V20h13v-9.8" />
+      <path d="M10 20v-5h4v5" />
+    </symbol>
+
+    <symbol id="i-cloud" viewBox="0 0 24 24">
+      <path d="M7.6 18.5h9.2a4 4 0 0 0 .3-8 6.1 6.1 0 0 0-11.7 1.8A3.2 3.2 0 0 0 7.6 18.5Z" />
+      <path d="m15 8 1.7 2.1 2.3-1.5" />
+    </symbol>
+
+    <symbol id="i-globe" viewBox="0 0 24 24">
+      <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z" />
+      <path d="M3 12h18M12 3c2.3 2.4 3.5 5.4 3.5 9S14.3 18.6 12 21M12 3c-2.3 2.4-3.5 5.4-3.5 9s1.2 6.6 3.5 9" />
+      <path d="M18.2 18.5c1.4 0 2.5-1.1 2.5-2.5s-1.1-2.5-2.5-2.5-2.5 1.1-2.5 2.5 1.1 2.5 2.5 2.5Z" />
+    </symbol>
+
+    <symbol id="i-bed" viewBox="0 0 24 24">
+      <path d="M4 10V6h3.5a3 3 0 0 1 3 3v1" />
+      <path d="M4 10h16a2 2 0 0 1 2 2v5H2v-5a2 2 0 0 1 2-2Z" />
+      <path d="M2 20v-3M22 20v-3" />
+    </symbol>
+
+    <symbol id="i-bath" viewBox="0 0 24 24">
+      <path d="M6 11V6.8A2.8 2.8 0 0 1 8.8 4h.3A2.9 2.9 0 0 1 12 6.9" />
+      <path d="M4 11h18v2a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6v-2h2Z" />
+      <path d="M6 21v-2M18 21v-2" />
+    </symbol>
+
+    <symbol id="i-ruler" viewBox="0 0 24 24">
+      <path d="M4 19V5l15 14H4Z" />
+      <path d="M8 17v-2M11 17v-2M14 17v-2" />
+    </symbol>
+
+    <symbol id="i-box" viewBox="0 0 24 24">
+      <path d="M5 5h14v14H5z" />
+      <path d="M9 5v5h6V5" />
+    </symbol>
+  </svg>
+
+  <div class="top-bar">
+    <div class="container top-content">
+      <div class="top-left">
+        <span class="top-item">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 6h16v12H4z"></path>
+            <path d="m4 7 8 6 8-6"></path>
+          </svg>
+          Info@webmail.com
+        </span>
+
+        <span class="top-item">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z"></path>
+            <circle cx="12" cy="9" r="2.4"></circle>
+          </svg>
+          547 ns tower St. anglo City, USA
+        </span>
+      </div>
+
+      <div class="top-right">
+        <a href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24">
+            <path d="M14 8h2V5h-2c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.4l.6-3h-3V9c0-.6.4-1 1-1Z"></path>
+          </svg>
+        </a>
+
+        <a href="#" aria-label="Twitter">
+          <svg viewBox="0 0 24 24">
+            <path d="M21 6.2c-.7.3-1.5.5-2.3.6.8-.5 1.4-1.2 1.7-2.1-.8.5-1.6.8-2.5 1A4 4 0 0 0 11 9.3c0 .3 0 .6.1.9A11.4 11.4 0 0 1 3 6.1a4 4 0 0 0 1.2 5.3c-.6 0-1.2-.2-1.8-.5v.1a4 4 0 0 0 3.2 3.9c-.3.1-.7.1-1.1.1-.3 0-.5 0-.8-.1a4 4 0 0 0 3.7 2.8A8 8 0 0 1 2.5 19.4 11.3 11.3 0 0 0 8.6 21c7.3 0 11.3-6 11.3-11.3v-.5c.8-.6 1.5-1.3 2.1-2Z"></path>
+          </svg>
+        </a>
+
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24">
+            <rect x="5" y="5" width="14" height="14" rx="4"></rect>
+            <circle cx="12" cy="12" r="3.2"></circle>
+            <circle cx="16.5" cy="7.5" r="1"></circle>
+          </svg>
+        </a>
+
+        <a href="#" aria-label="Youtube">
+          <svg viewBox="0 0 24 24">
+            <path d="M21 12s0-3.4-.4-4.8c-.2-.8-.8-1.4-1.6-1.6C17.6 5.2 12 5.2 12 5.2s-5.6 0-7 .4c-.8.2-1.4.8-1.6 1.6C3 8.6 3 12 3 12s0 3.4.4 4.8c.2.8.8 1.4 1.6 1.6 1.4.4 7 .4 7 .4s5.6 0 7-.4c.8-.2 1.4-.8 1.6-1.6.4-1.4.4-4.8.4-4.8Z"></path>
+            <path d="M10 9.5v5l4.5-2.5L10 9.5Z"></path>
+          </svg>
+        </a>
+
+        <a href="#" aria-label="Pinterest">
+          <svg viewBox="0 0 24 24">
+            <path d="M12.2 3C7.3 3 5 6.3 5 9.8c0 2.1 1.2 4.6 3 5.4.3.1.5.1.6-.2.1-.2.4-1.4.5-1.8.1-.3 0-.4-.2-.7-.6-.7-1-1.5-1-2.7 0-2.6 2-5.1 5.1-5.1 2.8 0 4.6 1.9 4.6 4.5 0 3-1.5 5.1-3.5 5.1-1.1 0-1.9-.9-1.6-2l.8-3.1c.2-1-.2-1.8-1.2-1.8-1 0-1.8 1-1.8 2.4 0 .9.3 1.5.3 1.5l-1.2 5.1c-.3 1.4-.2 3.4-.1 4.7h.1c.6-1 1.5-2.5 1.8-3.8l.5-2c.5.9 1.5 1.6 2.7 1.6 3.6 0 6.1-3.3 6.1-7.7C20.5 6 17.4 3 12.2 3Z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo">
+        <span class="logo-mark">R</span>eanty<span>.</span>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="menu-btn">☰</label>
+
+      <nav class="menu">
+        <a href="#" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#feature">Feature</a>
+        <a href="#market">Market</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="#" class="login">Log In</a>
+        <a href="#" class="signup">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <input type="radio" name="hero-slide" id="slide-1" checked />
+    <input type="radio" name="hero-slide" id="slide-2" />
+    <input type="radio" name="hero-slide" id="slide-3" />
+
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Find the best Real Estate on your country .</h1>
+
+        <p>
+          With over 1 million homes for sale available on the website,
+          Renting can match you with a house.
+        </p>
+
+        <a href="#" class="btn">
+          Start membership
+          <span>›</span>
+        </a>
+
+        <div class="hero-slider">
+          <div class="thumbs">
+            <label for="slide-1" class="thumb thumb-1">
+              <span>HOUSE 1</span>
+            </label>
+
+            <label for="slide-2" class="thumb thumb-2">
+              <span>HOUSE 2</span>
+            </label>
+
+            <label for="slide-3" class="thumb thumb-3">
+              <span>HOUSE 3</span>
+            </label>
+          </div>
+
+          <div class="slide-lines">
+            <label for="slide-1" class="line-dot line-1"></label>
+            <label for="slide-2" class="line-dot line-2"></label>
+            <label for="slide-3" class="line-dot line-3"></label>
+          </div>
+
+          <div class="slide-numbers">
+            <label for="slide-1" class="num num-1">1</label>
+            <label for="slide-2" class="num num-2">2</label>
+            <label for="slide-3" class="num num-3">3</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image">
+  <div class="hero-photo photo-1">
+    <img src="./assets/hero-house.jpg" alt="House 1" />
+  </div>
+
+  <div class="hero-photo photo-2">
+    <img src="./assets/living-house.jpg" alt="House 2" />
+  </div>
+
+  <div class="hero-photo photo-3">
+    <img src="./assets/property-2.jpg" alt="House 3" />
+  </div>
+
+  <svg
+    class="hero-arrow"
+    viewBox="0 0 370 200"
+    aria-hidden="true"
+    focusable="false"
+  >
+    <path
+      class="hero-arrow-main"
+      d="
+        M 12 8
+        C 3 72 68 155 155 166
+        C 215 174 258 114 220 78
+        C 186 46 130 64 132 121
+        C 134 171 188 193 255 174
+        C 292 164 322 153 345 148
+      "
+    />
+
+    <path
+      class="hero-arrow-head"
+      d="
+        M 305 147
+        C 321 144 335 141 349 139
+        M 349 139
+        C 340 153 331 166 323 178
+      "
+    />
+  </svg>
+
+  <div class="revenue-card">
+    <div class="money-icon">$</div>
+    <div class="chart-icon">▴▴▴</div>
+
+    <h3>$7454.21</h3>
+    <p>Revenue</p>
+  </div>
+
+  <div class="how-card">
+    <span>How it works</span>
+    <button type="button">▶</button>
+  </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="guides section" id="about">
+    <div class="container">
+      <div class="section-title">
+        <h2>
+          Commercial Real Estate
+          <br />
+          And Office
+        </h2>
+
+        <p>
+          Work with Renting brokers who help you to get started with smart tools to.
+        </p>
+      </div>
+
+      <div class="guide-cards">
+        <div class="guide-card">
+          <div class="icon-round">
+            <svg>
+              <use href="#i-user-money" />
+            </svg>
+          </div>
+
+          <h3>Buyer Guides</h3>
+          <p>Nurture valuable leads into customers, and turn one time.</p>
+        </div>
+
+        <div class="guide-card active-card">
+          <div class="icon-round">
+            <svg>
+              <use href="#i-user-money" />
+            </svg>
+          </div>
+
+          <h3>Renter Guides</h3>
+          <p>Build brand awareness on the top social media networks.</p>
+        </div>
+
+        <div class="guide-card">
+          <div class="icon-round">
+            <svg>
+              <use href="#i-home-money" />
+            </svg>
+          </div>
+
+          <h3>Seller Guides</h3>
+          <p>Get professionally-written content that attracts qualified.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dream section" id="feature">
+    <div class="container dream-grid">
+      <div class="dream-images">
+        <div class="img-big">
+          <img src="./assets/living-house.jpg" alt="Modern living space" />
+        </div>
+
+        <div class="img-small">
+          <img src="./assets/property-2.jpg" alt="Modern house" />
+        </div>
+
+        <div class="rating">
+          ★
+          <span>5 Star Rating</span>
+        </div>
+      </div>
+
+      <div class="dream-text">
+        <h2>
+          Dream Living Spaces
+          <br />
+          Setting New Build
+        </h2>
+
+        <p>
+          SeaWire Web is a wireframe kit that has more than 15 popular
+          categories and more than 200 screens.
+        </p>
+
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg>
+              <use href="#i-home-line" />
+            </svg>
+          </div>
+
+          <div>
+            <h4>The perfect Residency</h4>
+            <p>Take a deep dive and browse origin neighborhood photos.</p>
+          </div>
+        </div>
+
+        <div class="feature-item shadow">
+          <div class="feature-icon">
+            <svg>
+              <use href="#i-cloud" />
+            </svg>
+          </div>
+
+          <div>
+            <h4>Global Architect Experts</h4>
+            <p>Take a deep dive and browse origin neighborhood photos.</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg>
+              <use href="#i-globe" />
+            </svg>
+          </div>
+
+          <div>
+            <h4>Built-in storage capable</h4>
+            <p>Take a deep dive and browse origin neighborhood photos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="today section">
+    <div class="container today-grid">
+      <div class="today-text">
+        <span class="mini-title">
+  <svg class="about-home-icon" viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      d="M12 3.8L18.8 7.7V15.5L12 19.4L5.2 15.5V7.7L12 3.8Z"
+    ></path>
+    <circle cx="12" cy="11.6" r="2.6"></circle>
+  </svg>
+  About home
+</span>
+
+        <h2>Today Sells Properties</h2>
+
+        <p>
+          SeaWire Web is a wireframe kit that has more than 15 popular
+          categories and more than 200 screens.
+        </p>
+
+        <ul>
+          <li>Live Music concert at Newyork</li>
+          <li>Our best boat Tour is just for you</li>
+          <li>Live Music concert at Newyork</li>
+          <li>Our best boat Tour is just for you</li>
+          <li>Live Music concert at Newyork</li>
+        </ul>
+
+        <div class="tiny-slider">
+          <div>HOUSE 1</div>
+          <div>HOUSE 2</div>
+          <div>HOUSE 3</div>
+
+          <span></span>
+
+          <small>1</small>
+          <small>2</small>
+          <small>3</small>
+        </div>
+      </div>
+
+      <div class="today-images">
+        <img src="./assets/property-1.jpg" alt="Luxury property" />
+
+        <div>
+          <img src="./assets/property-2.jpg" alt="Modern villa" />
+          <img src="./assets/property-3.jpg" alt="House interior" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-title dark-title">
+        <h2>Services provide for you</h2>
+        <p>
+          There are many variations of passages of lorem Ipsum available,
+          but the majority have suffered alteration.
+        </p>
+      </div>
+
+      <div class="service-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg>
+              <use href="#i-bed" />
+            </svg>
+          </div>
+
+          <h3>Bed Rooms</h3>
+          <p>Desktop publishing software like aldus page maker including.</p>
+          <a href="#">Learn more →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg>
+              <use href="#i-bath" />
+            </svg>
+          </div>
+
+          <h3>Swimming pool</h3>
+          <p>React creative agency amet, conse tetur adipisicing elit.</p>
+          <a href="#">Learn more →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg>
+              <use href="#i-ruler" />
+            </svg>
+          </div>
+
+          <h3>Copywriting content</h3>
+          <p>The standard chunk of used since the 1500s is reproduced.</p>
+          <a href="#">Learn more →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg>
+              <use href="#i-home-money" />
+            </svg>
+          </div>
+
+          <h3>Smart Home</h3>
+          <p>The standard chunk of used since the 1500s is reproduced.</p>
+          <a href="#">Learn more →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg>
+              <use href="#i-box" />
+            </svg>
+          </div>
+
+          <h3>Libarary area</h3>
+          <p>Desktop publishing software like aldus page maker including.</p>
+          <a href="#">Learn more →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg>
+              <use href="#i-user-money" />
+            </svg>
+          </div>
+
+          <h3>Responsive Duty</h3>
+          <p>React creative agency amet, conse tetur adipisicing elit.</p>
+          <a href="#">Learn more →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="property section" id="market">
+  <div class="container">
+    <div class="property-head">
+      <div class="property-title">
+        <h2>Featured Property</h2>
+        <p>Find your suitable house here and stay safe and relax with pleasure.</p>
+      </div>
+
+      <div class="tabs">
+        <a href="#" class="active">Appartment</a>
+        <a href="#">Villa</a>
+        <a href="#">Land</a>
+      </div>
+    </div>
+
+    <div class="property-grid">
+      <div class="property-card">
+        <img src="./assets/property-1.jpg" alt="The Stokes Appartment" />
+
+        <div class="property-info">
+          <h3>The Stokes Appartment</h3>
+
+          <p>
+            <span class="pin-icon"></span>
+            Cleveland, United States
+          </p>
+
+          <strong>$2,32,120</strong>
+
+          <button type="button">→</button>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <img src="./assets/property-2.jpg" alt="The Stokes Appartment" />
+
+        <div class="property-info">
+          <h3>The Stokes Appartment</h3>
+
+          <p>
+            <span class="pin-icon"></span>
+            Cleveland, United States
+          </p>
+
+          <strong>$2,32,120</strong>
+
+          <button type="button">→</button>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <img src="./assets/property-3.jpg" alt="The Stokes Appartment" />
+
+        <div class="property-info">
+          <h3>The Stokes Appartment</h3>
+
+          <p>
+            <span class="pin-icon"></span>
+            Cleveland, United States
+          </p>
+
+          <strong>$2,32,120</strong>
+
+          <button type="button">→</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="property-btn-wrap">
+      <a href="#" class="outline-btn">Explore Property</a>
+    </div>
+  </div>
+
+  <div class="map-banner">
+    <div class="map-card">
+      <img src="./assets/property-1.jpg" alt="Small property" />
+
+      <div>
+        <h3>$4,000</h3>
+        <p>242 Metric way</p>
+        <small>🛏 2 &nbsp; 🛁 2 &nbsp; ◺ 500sqft</small>
+      </div>
+    </div>
+
+    <div class="unit">
+      UNIT NO.
+      <strong>9A</strong>
+    </div>
+  </div>
+</section>
+
+  <section class="testimonial section">
+    <div class="container">
+      <div class="section-title">
+        <h2>What our customers are saying</h2>
+        <p>
+          We make sure you have a fine distance with the sickness.
+          We make you never lose hope.
+        </p>
+      </div>
+
+      <div class="testimonial-grid">
+        <button class="circle-btn" type="button">‹</button>
+
+        <div class="customer-img">
+          <img src="./assets/customer.jpg" alt="Happy real estate customer" />
+        </div>
+
+        <div class="quote">
+          <div class="quote-mark" aria-hidden="true">
+  <svg viewBox="0 0 82 48" xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M26.8 8.2C16.8 11.3 10 19.5 10 29.2C10 37.2 15.7 43 23.2 43C30.2 43 35.3 38.1 35.3 31.5C35.3 25.1 30.6 20.7 24.3 20.7C22.5 20.7 20.7 21.1 19.2 21.9C20.4 17.1 24.3 13.1 30.3 11.2L26.8 8.2Z"
+    />
+    <path
+      d="M63.8 8.2C53.8 11.3 47 19.5 47 29.2C47 37.2 52.7 43 60.2 43C67.2 43 72.3 38.1 72.3 31.5C72.3 25.1 67.6 20.7 61.3 20.7C59.5 20.7 57.7 21.1 56.2 21.9C57.4 17.1 61.3 13.1 67.3 11.2L63.8 8.2Z"
+    />
+  </svg>
+</div>
+          <p>
+            We make sure you have a fine distance with the sickness.
+            We make you never lose hope. We make sure you have with the sickness.
+          </p>
+
+          <div class="stars">★★★★★</div>
+
+          <h4>Yunus Seyhan</h4>
+          <span>Postgraduate Student</span>
+        </div>
+
+        <button class="circle-btn active-circle" type="button">›</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects section">
+    <div class="container">
+      <div class="section-title">
+        <h2>
+          We build more projects
+          <br />
+          successful
+        </h2>
+      </div>
+
+      <div class="city-grid">
+        <div class="city-card" style="background-image: url('./assets/property-1.jpg');">
+          <h4>San Francisco, California</h4>
+          <a href="#">See more ›</a>
+        </div>
+
+        <div class="city-card" style="background-image: url('./assets/property-2.jpg');">
+          <h4>Washington DC</h4>
+          <a href="#">See more ›</a>
+        </div>
+
+        <div class="city-card" style="background-image: url('./assets/property-3.jpg');">
+          <h4>Chicago</h4>
+          <a href="#">See more ›</a>
+        </div>
+      </div>
+
+      <form class="subscribe">
+        <span>✉</span>
+        <input type="email" placeholder="Enter your email here" />
+        <button type="button">Subscribe</button>
+      </form>
+
+      <div class="section-title blog-title">
+        <h2>From our blog</h2>
+        <p>Find your suitable house here and stay safe and relax with pleasure.</p>
+      </div>
+
+      <div class="blog-grid">
+        <article class="blog-card">
+          <img src="./assets/blog-1.jpg" alt="Real estate blog" />
+
+          <div class="blog-body">
+            <h3>How to rent a home very easily?</h3>
+            <span>⌂ Rentals</span>
+            <p>
+              How to rent a home very easily in this pandemic situation.
+              You can rent house through using our platform...
+            </p>
+            <div class="blog-meta">□ 3 years ago &nbsp;&nbsp; ♙ By Mike Hesson</div>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <img src="./assets/blog-2.jpg" alt="Real estate blog" />
+
+          <div class="blog-body">
+            <h3>How to rent a home very easily?</h3>
+            <span>⌂ Rentals</span>
+            <p>
+              How to rent a home very easily in this pandemic situation.
+              You can rent house through using our platform...
+            </p>
+            <div class="blog-meta">□ 3 years ago &nbsp;&nbsp; ♙ By Mike Hesson</div>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <img src="./assets/blog-3.jpg" alt="Real estate blog" />
+
+          <div class="blog-body">
+            <h3>How to rent a home very easily?</h3>
+            <span>⌂ Rentals</span>
+            <p>
+              How to rent a home very easily in this pandemic situation.
+              You can rent house through using our platform...
+            </p>
+            <div class="blog-meta">□ 3 years ago &nbsp;&nbsp; ♙ By Mike Hesson</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="center">
+        <a href="#" class="outline-btn">Read All</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-title">
+        <span class="orange-text">Contact with us</span>
+        <h2>Looking For To Buy A Property?</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-left">
+          <p>
+            Browse our property listing and find your best and suitable home
+            or house for sale, rent and buying. It's so easy and fast.
+          </p>
+
+          <ul>
+            <li>Aecthic tote bag elit dicta sunt</li>
+            <li>Largest global RealEstate market</li>
+            <li>Nor again is there anyone</li>
+          </ul>
+
+          <div class="contact-img">
+            <img src="./assets/living-house.jpg" alt="Contact real estate" />
+            <div></div>
+          </div>
+        </div>
+
+        <form class="contact-form">
+          <h2>Contact Us</h2>
+
+          <label>Name</label>
+          <input type="text" placeholder="Enter your name" />
+
+          <label>Email</label>
+          <input type="email" placeholder="Enter your email" />
+
+          <label>Message</label>
+          <textarea placeholder="Enter your message"></textarea>
+
+          <button type="button">Send</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="footer-logo">⌂ Reanty.</a>
+
+        <p>With over 1 million homes for sale available on the website.</p>
+
+        <div class="socials">
+          <span>in</span>
+          <span>f</span>
+          <span>t</span>
+        </div>
+      </div>
+
+      <div>
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Mobile</a>
+        <a href="#">Blog</a>
+        <a href="#">How we work?</a>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <a href="#">Help/FAQ</a>
+        <a href="#">Press</a>
+        <a href="#">Affiliates</a>
+        <a href="#">Property owners</a>
+        <a href="#">Partners</a>
+      </div>
+
+      <div>
+        <h4>More</h4>
+        <a href="#">Land fees</a>
+        <a href="#">Property</a>
+        <a href="#">Law tips</a>
+        <a href="#">Nadges</a>
+        <a href="#">Privacy</a>
+      </div>
+
+      <div>
+        <h4>Head Office</h4>
+
+        <p>
+          Xilliams Corner Wine © 2017. 1112 A Market St # Ste B12,
+          Charlottesville, CA 45565
+        </p>
+
+        <h4>News letter</h4>
+
+        <div class="footer-input">
+          <input type="email" placeholder="Enter your email address" />
+          <span>✉</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>email@gmail.com</span>
+      <span>[123] 456-7890</span>
+      <span>© 2026. All rights reserved.</span>
+    </div>
+  </footer>
+</body>
+</html>
